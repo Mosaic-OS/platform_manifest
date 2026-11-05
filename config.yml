@@ -23,9 +23,6 @@ additional_projects:
   - path: device/google/felix-kernels/6.1
     name: device_google_felix-kernels_6.1
     clone_depth: 1
-  - path: device/google/laguna-kernels/6.6
-    name: device_google_laguna-kernels_6.6
-    clone_depth: 1
   - path: device/google/laguna-kernels/6.18
     name: device_google_laguna-kernels_6.18
     clone_depth: 1
@@ -164,18 +161,23 @@ forked_aosp_repos:
     - platform/build/soong
     - platform/cts
     - platform/development
+    - platform/external/aac
+    - platform/external/avb
     - platform/external/cldr
     - platform/external/conscrypt
     - platform/external/exfatprogs
     - platform/external/freetype
+    - platform/external/hplip
     - platform/external/icu
     - platform/external/libcupsfilters
     - platform/external/libhevc
     - platform/external/libjxl
+    - platform/external/libopenapv
     - platform/external/libpng
     - platform/external/mesa3d
     - platform/external/protobuf
     - platform/external/selinux
+    - platform/external/tremolo
     - platform/external/wpa_supplicant_8
     - platform/frameworks/av
     - platform/frameworks/base
@@ -188,6 +190,7 @@ forked_aosp_repos:
     - platform/hardware/st/nfc
     - platform/libcore
     - platform/packages/apps/Calendar
+    - platform/packages/apps/Car/Settings
     - platform/packages/apps/CellBroadcastReceiver
     - platform/packages/apps/Contacts
     - platform/packages/apps/ContactsPicker
@@ -196,10 +199,12 @@ forked_aosp_repos:
     - platform/packages/apps/EmergencyInfo
     - platform/packages/apps/Gallery2
     - platform/packages/apps/Launcher3
+    - platform/packages/apps/ManagedProvisioning
     - platform/packages/apps/Settings
     - platform/packages/apps/SettingsIntelligence
     - platform/packages/apps/StorageManager
     - platform/packages/apps/ThemePicker
+    - platform/packages/apps/TvSettings
     - platform/packages/apps/WallpaperPicker2
     - platform/packages/inputmethods/LatinIME
     - platform/packages/modules/adb
@@ -210,9 +215,12 @@ forked_aosp_repos:
     - platform/packages/modules/Connectivity
     - platform/packages/modules/DnsResolver
     - platform/packages/modules/HealthFitness
+    - platform/packages/modules/IntentResolver
     - platform/packages/modules/NetworkStack
+    - platform/packages/modules/NeuralNetworks
     - platform/packages/modules/Nfc
     - platform/packages/modules/Permission
+    - platform/packages/modules/Profiling
     - platform/packages/modules/RemoteKeyProvisioning
     - platform/packages/modules/StatsD
     - platform/packages/modules/Telephony
@@ -224,6 +232,7 @@ forked_aosp_repos:
     - platform/packages/providers/MediaProvider
     - platform/packages/providers/TelephonyProvider
     - platform/packages/services/BuiltInPrintService
+    - platform/packages/services/Iwlan
     - platform/packages/services/Mms
     - platform/packages/services/Telecomm
     - platform/packages/services/Telephony
@@ -243,6 +252,7 @@ forked_aosp_repos:
     - platform/system/zygote
     - platform/tools/apksig
     - platform/tools/metalava
+    - trusty/lib
 clone_depth_1_aosp_repos:
   - platform/external/deqp
   - platform/external/icu
@@ -263,6 +273,7 @@ removed_aosp_repos:
   - device/google/atv
   - device/google/common/etm
   - device/google/contexthub
+  - device/google/laguna-kernels/6.6
   - device/google/trout
   - kernel/prebuilts/6.18/arm64
   - kernel/prebuilts/6.18/x86-64
