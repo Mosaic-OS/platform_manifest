@@ -954,7 +954,7 @@
   <project path="system/libufdt" name="platform_system_libufdt" groups="pdk" remote="grapheneos" aosp-name="platform/system/libufdt"/>
   <project path="system/liburingutils" name="platform/system/liburingutils" groups="pdk"/>
   <project path="system/libvintf" name="platform/system/libvintf" groups="pdk"/>
-  <project path="system/libziparchive" name="platform/system/libziparchive" groups="pdk"/>
+  <project path="system/libziparchive" name="libziparchive" groups="pdk" remote="mosaicos" aosp-name="platform/system/libziparchive"/>
   <project path="system/linkerconfig" name="platform/system/linkerconfig" groups="pdk"/>
   <project path="system/logging" name="platform_system_logging" groups="pdk" remote="grapheneos" aosp-name="platform/system/logging"/>
   <project path="system/media" name="platform/system/media" groups="pdk"/>
