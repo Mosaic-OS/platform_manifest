@@ -86,24 +86,24 @@
   <project path="device/generic/x86" name="device/generic/x86" groups="pdk"/>
   <project path="device/generic/x86_64" name="device/generic/x86_64" groups="pdk"/>
   <project path="device/google_car" name="device/google_car" groups="pdk"/>
-  <project path="device/google/akita-kernels/6.1" name="device_google_akita-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/bluejay-kernels/6.1" name="device_google_bluejay-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/caimito-kernels/6.1" name="device_google_caimito-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/comet-kernels/6.1" name="device_google_comet-kernels_6.1" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/akita-kernels/6.1" name="device_google_akita-kernels_6.1" remote="grapheneos" clone-depth="1" revision="8162b2a66b4c8bd32591910f909553856b459f77"/>
+  <project path="device/google/bluejay-kernels/6.1" name="device_google_bluejay-kernels_6.1" remote="grapheneos" clone-depth="1" revision="a967ee479caa50870cc4c027572de9f52819c5a3"/>
+  <project path="device/google/caimito-kernels/6.1" name="device_google_caimito-kernels_6.1" remote="grapheneos" clone-depth="1" revision="28ab7aa0c96dfd140cc0ad99eba664a6eabb5c23"/>
+  <project path="device/google/comet-kernels/6.1" name="device_google_comet-kernels_6.1" remote="grapheneos" clone-depth="1" revision="d3dbaabb14cd033f0e10b07202374bedc38432d5"/>
   <project path="device/google/cuttlefish" name="device_google_cuttlefish" groups="device,pdk" remote="grapheneos" aosp-name="device/google/cuttlefish"/>
   <project path="device/google/cuttlefish_prebuilts" name="device/google/cuttlefish_prebuilts" groups="device,pdk" clone-depth="1"/>
   <project path="device/google/cuttlefish_vmm" name="device/google/cuttlefish_vmm" groups="device,pdk" clone-depth="1"/>
-  <project path="device/google/felix-kernels/6.1" name="device_google_felix-kernels_6.1" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/felix-kernels/6.1" name="device_google_felix-kernels_6.1" remote="grapheneos" clone-depth="1" revision="97397f421bb36ba94a6a4e5e3687d3e6b03d6eb5"/>
   <project path="device/google/laguna-kernels/6.18" name="device_google_laguna-kernels_6.18" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/lynx-kernels/6.1" name="device_google_lynx-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/pantah-kernels/6.1" name="device_google_pantah-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/raviole-kernels/6.1" name="device_google_raviole-kernels_6.1" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/lynx-kernels/6.1" name="device_google_lynx-kernels_6.1" remote="grapheneos" clone-depth="1" revision="be99ed4d988cc27be72724616a385aa2a6135917"/>
+  <project path="device/google/pantah-kernels/6.1" name="device_google_pantah-kernels_6.1" remote="grapheneos" clone-depth="1" revision="6f1993ae6717b646a5d15c2a6559595a62f10463"/>
+  <project path="device/google/raviole-kernels/6.1" name="device_google_raviole-kernels_6.1" remote="grapheneos" clone-depth="1" revision="214e91c76a706cc7327354be3540e0d323b97eaa"/>
   <project path="device/google/sdv" name="device/google/sdv" groups="swcar,pdk" clone-depth="1"/>
   <project path="device/google/sdv_display_safety" name="device/google/sdv_display_safety" groups="swcar,pdk" clone-depth="1"/>
-  <project path="device/google/shusky-kernels/6.1" name="device_google_shusky-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/stallion-kernels/6.1" name="device_google_stallion-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/tangorpro-kernels/6.1" name="device_google_tangorpro-kernels_6.1" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/tegu-kernels/6.1" name="device_google_tegu-kernels_6.1" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/shusky-kernels/6.1" name="device_google_shusky-kernels_6.1" remote="grapheneos" clone-depth="1" revision="c55d2385d944b666fe193a7740b20a7fcde2f958"/>
+  <project path="device/google/stallion-kernels/6.1" name="device_google_stallion-kernels_6.1" remote="grapheneos" clone-depth="1" revision="604e5d203fb9e29b5c0d999d74215c8da2877e7d"/>
+  <project path="device/google/tangorpro-kernels/6.1" name="device_google_tangorpro-kernels_6.1" remote="grapheneos" clone-depth="1" revision="a8328a83f3dfaa79bc7c8808f83f948edf570f7d"/>
+  <project path="device/google/tegu-kernels/6.1" name="device_google_tegu-kernels_6.1" remote="grapheneos" clone-depth="1" revision="a00f3a3260ed77dd31054f7c970b2c94f0bc0418"/>
   <project path="device/linaro/dragonboard" name="device/linaro/dragonboard" groups="device,dragonboard,pdk"/>
   <project path="device/linaro/dragonboard-kernel" name="device/linaro/dragonboard-kernel" groups="device,dragonboard,pdk" clone-depth="1"/>
   <project path="device/linaro/hikey" name="device/linaro/hikey" groups="device,hikey,pdk"/>
