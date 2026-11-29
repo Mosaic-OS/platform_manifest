@@ -96,9 +96,10 @@
   <project path="device/google/cuttlefish_vmm" name="device/google/cuttlefish_vmm" groups="device,pdk" clone-depth="1"/>
   <project path="device/google/felix-kernels/6.1" name="device_google_felix-kernels_6.1" remote="grapheneos" clone-depth="1" revision="97397f421bb36ba94a6a4e5e3687d3e6b03d6eb5"/>
   <project path="device/google/laguna-kernels/6.18" name="device_google_laguna-kernels_6.18" remote="grapheneos" clone-depth="1"/>
-  <project path="device/google/lynx-kernels/6.1" name="device_google_lynx-kernels_6.1" remote="grapheneos" clone-depth="1" revision="be99ed4d988cc27be72724616a385aa2a6135917"/>
-  <project path="device/google/pantah-kernels/6.1" name="device_google_pantah-kernels_6.1" remote="grapheneos" clone-depth="1" revision="6f1993ae6717b646a5d15c2a6559595a62f10463"/>
-  <project path="device/google/raviole-kernels/6.1" name="device_google_raviole-kernels_6.1" remote="grapheneos" clone-depth="1" revision="214e91c76a706cc7327354be3540e0d323b97eaa"/>
+  <project path="device/google/lynx-kernels/6.1" name="device_google_lynx-kernels_6.1" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/pantah-kernels/6.1" name="device_google_pantah-kernels_6.1" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/pixel-kernels/6.18" name="device_google_pixel-kernels_6.18" remote="grapheneos" clone-depth="1"/>
+  <project path="device/google/raviole-kernels/6.1" name="device_google_raviole-kernels_6.1" remote="grapheneos" clone-depth="1"/>
   <project path="device/google/sdv" name="device/google/sdv" groups="swcar,pdk" clone-depth="1"/>
   <project path="device/google/sdv_display_safety" name="device/google/sdv_display_safety" groups="swcar,pdk" clone-depth="1"/>
   <project path="device/google/shusky-kernels/6.1" name="device_google_shusky-kernels_6.1" remote="grapheneos" clone-depth="1" revision="c55d2385d944b666fe193a7740b20a7fcde2f958"/>
@@ -561,7 +562,7 @@
   <project path="external/roboto-fonts" name="platform/external/roboto-fonts" groups="pdk"/>
   <project path="external/roboto-mono" name="platform/external/roboto-mono" groups="pdk"/>
   <project path="external/rootdev" name="platform/external/rootdev" groups="pdk"/>
-  <project path="external/rust/android-crates-io" name="platform/external/rust/android-crates-io" groups="pdk"/>
+  <project path="external/rust/android-crates-io" name="platform_external_rust_android-crates-io" groups="pdk" remote="grapheneos"/>
   <project path="external/rust/autocxx" name="platform/external/rust/autocxx" groups="pdk"/>
   <project path="external/rust/beto-rust" name="platform/external/rust/beto-rust" groups="pdk"/>
   <project path="external/rust/crabbyavif" name="platform/external/rust/crabbyavif" groups="pdk"/>
